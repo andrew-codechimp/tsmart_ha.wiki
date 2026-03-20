@@ -26,7 +26,7 @@ actions:
             metadata: {}
             data:
               message: "{{ state_attr('binary_sensor.YOUR_WATER_HEATER_error', 'summary') }}"
-              title: ‼️ Immersion Error
+              title: ‼️ Water Heater Error
       - conditions:
           - condition: trigger
             id:
