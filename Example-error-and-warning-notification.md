@@ -25,7 +25,7 @@ actions:
           - action: persistent_notification.create
             metadata: {}
             data:
-              message: "{{ state_attr('binary_sensor.YOUR_WATER_HEATER_error', 'summary') }}"
+              message: "{{ state_attr('binary_sensor.YOUR_WATER_HEATER_error', 'Summary') }}"
               title: ‼️ Water Heater Error
       - conditions:
           - condition: trigger
@@ -35,7 +35,7 @@ actions:
           - action: persistent_notification.create
             metadata: {}
             data:
-              message: "{{ state_attr('binary_sensor.YOUR_WATER_HEATER_warning', 'summary') }}"
+              message: "{{ state_attr('binary_sensor.YOUR_WATER_HEATER_warning', 'Summary') }}"
               title: ⚠️ Water Heater Warning
 mode: single
 ```
